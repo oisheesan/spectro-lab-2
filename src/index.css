@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+body { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, 'Apple Color Emoji','Segoe UI Emoji'; }
+.card { @apply rounded-2xl border border-zinc-800 bg-zinc-950 shadow-inner; }
+.btn { @apply px-4 py-2 rounded-xl shadow; }
+.btn-primary { @apply bg-emerald-600 hover:bg-emerald-500 text-white; }
+.btn-ghost { @apply bg-zinc-800 hover:bg-zinc-700 text-white; }
+.input { @apply bg-zinc-900/60 border border-zinc-700 rounded-lg p-2; }
+.textarea { @apply bg-zinc-900/60 border border-zinc-700 rounded-xl p-3; }
